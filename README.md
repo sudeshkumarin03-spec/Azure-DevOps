@@ -4,7 +4,7 @@ A portfolio of three independent, repo-ready projects for an Azure DevOps Engine
 
 | Project | What it demonstrates | Cost profile |
 | --- | --- | --- |
-| [01 — Network foundation](01-terraform-network-foundation/) | Terraform network modules, segmented subnets, NSG rules, remote state, CI/CD plan/apply | Network resources have no direct hourly charge |
+| [01 — Network foundation](01-terraform-network-foundation.md/) | Terraform network modules, segmented subnets, NSG rules, remote state, CI/CD plan/apply | Network resources have no direct hourly charge |
 | [02 — Secure Linux VM](02-terraform-linux-vm/) | Linux VM, SSH key authentication, constrained ingress, cloud-init, pipeline provisioning | VM, disk, and public IP incur charges while allocated |
 | [03 — App Service CI/CD](03-terraform-appservice-cicd/) | Terraform App Service infrastructure plus application package deployment from Azure Pipelines | App Service Plan incurs charges while provisioned |
 
